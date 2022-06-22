@@ -1,5 +1,3 @@
-# ***Snoidepaedia*** Developer Guide
-
 Here are a few things to note during development.
 
 ## Issues
@@ -23,5 +21,5 @@ Besides normal viewport-sized images, we have the following types of special ima
 
 Besides normal auto-sized tables, we have the following types of special tables:
 * `table-about`: Use `{: .table-about}` selector. Used in **About *@snoidetx*** page to facilitate logos and timelines.
-* `table-resource`: Use `{: .table-resource` selector. Used in **Resource** page to facilitate resource viewing.
+* `table-resource`: Use `{: .table-resource }` selector. Used in **Resource** page to facilitate resource viewing.
 

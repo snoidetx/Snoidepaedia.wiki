@@ -1,5 +1,3 @@
-# ***Snoidepaedia*** Release Logs
-
 Below shows the release logs of ***Snoidepaedia***, including release versions, dates and contents.
 
 | Version | Release Date | Content |

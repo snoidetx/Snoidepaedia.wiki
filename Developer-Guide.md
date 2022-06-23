@@ -20,6 +20,7 @@ Besides normal viewport-sized images, we have the following types of special ima
 ## Tables
 
 Besides normal auto-sized tables, we have the following types of special tables:
-* `table-about`: Use `{: .table-about}` selector. Used in **About *@snoidetx*** page to facilitate logos and timelines.
+* `table-about`: Use `{: .table-about }` selector. Used in **About *@snoidetx*** page to facilitate logos and timelines.
+* `table-profile`: Use `{: .table-profile }` selector. Used in **About *@snoidetx*** page to make contact card.
 * `table-resource`: Use `{: .table-resource }` selector. Used in **Resource** page to facilitate resource viewing.
 

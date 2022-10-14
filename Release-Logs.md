@@ -2,6 +2,7 @@ Below shows the release logs of ***Snoidepaedia***, including release versions, 
 
 | Version | Release Date | Content |
 | :-: | :-: | :-- |
+| [v1.3.4](https://github.com/snoidetx/Snoidepaedia/releases/tag/v1.3.4) | 14/10/2022 | • Update Research structure. |
 | [v1.3.3](https://github.com/snoidetx/Snoidepaedia/releases/tag/v1.3.3) | 31/08/2022 | • Update contents (regular update). |
 | [v1.3.2](https://github.com/snoidetx/Snoidepaedia/releases/tag/v1.3.2) | 12/08/2022 | • Reduce contacts size. |
 | [v1.3.1](https://github.com/snoidetx/Snoidepaedia/releases/tag/v1.3.1) | 12/08/2022 | • Move contacts to navigation footer. |
